@@ -1,0 +1,22 @@
+SUPPLY CLOSET — SHELF A
+========================
+Torch oil, rope, chalk, spare handles.
+
+Oswin's note:
+  "The password is locked in a vault.
+   To open the vault, you must BUILD it yourself.
+
+   Step 1: Create a folder here called  vault
+             mkdir vault
+
+   Step 2: Go inside it
+             cd vault
+
+   Step 3: Create a file called  key.txt
+             touch key.txt
+
+   Step 4: Go back up and run the unlock script:
+             cd ..
+             python3 unlock_vault.py
+
+   The vault only opens if you built it correctly."

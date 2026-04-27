@@ -1,0 +1,17 @@
+TOWER LIBRARY — CATALOG
+========================
+  "ls: A Guide to Seeing Things"
+  "cd for Beginners: You Are Always Somewhere"
+  "The pwd Manifesto"
+  "Hidden Files and the People Who Found Them"
+  "Sir Pip: Small Knight, Large Impact"
+
+CHALLENGE:
+  Create a folder here called  my_research
+  Inside it, create  notes.txt
+  Write 3 things you have learned in the castle.
+
+  mkdir my_research
+  cd my_research
+  touch notes.txt
+  echo "I learned..." >> notes.txt

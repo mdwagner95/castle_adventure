@@ -1,0 +1,15 @@
+TREASURY INVENTORY
+===================
+Gold coins:    1,247
+Silver coins:  8,904
+Jeweled rings:    12
+Sir Pip's IOU:     1  (amount: large)
+
+A note on the wall:
+  "The real treasure is the commands you learned along the way."
+
+  ... and also all this gold.
+
+HINT: One password left. Check the main castle folder.
+      Something grows there you may not have noticed yet.
+      Use  ls  back in castle_adventure/ to find it.

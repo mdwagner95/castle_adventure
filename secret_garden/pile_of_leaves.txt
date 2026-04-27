@@ -1,0 +1,11 @@
+A pile of dry autumn leaves.
+Rustling in the wind. Nothing here.
+Definitely nothing underneath.
+Nope.
+
+...
+
+Still reading?
+
+You need to  rm  this file.
+Then run  python3 garden_secret.py

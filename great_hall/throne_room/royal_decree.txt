@@ -1,0 +1,16 @@
+BY ORDER OF KING ALDEMAR:
+
+  I.  All adventurers must draw a map.
+ II.  Hidden things reward the curious.
+III.  mkdir and touch are tools of builders.
+ IV.  The one who finds all 5 passwords earns glory.
+
+CHALLENGE:
+  Create a folder here called  kings_map_room
+    mkdir kings_map_room
+
+  Go inside and create  my_map.txt
+    cd kings_map_room
+    touch my_map.txt
+
+  Start writing your castle map inside it!

@@ -1,0 +1,11 @@
+GREAT HALL NOTICE BOARD
+========================
+Rooms here:
+  dining_area/    — where the feasts happen
+  throne_room/    — the king's room
+  fireplace_nook/ — warm and mysterious
+
+CHALLENGE:
+  Use  ls  to see all three rooms.
+  Use  pwd  to check where you are.
+  Write both on your map!

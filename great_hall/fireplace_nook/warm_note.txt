@@ -1,0 +1,8 @@
+You sit by the fire. A cat sleeps on the rug.
+
+Letters glow on the wall:
+
+   python3 fire_spell.py
+
+Run the script to learn the second password.
+The cat opens one eye. It is judging you.

@@ -1,0 +1,14 @@
+ARMORY RULES  (Posted by Private Oswin)
+=========================================
+1. Do not touch the swords.
+2. You touched the swords, didn't you.
+3. The supply closet is "locked."
+
+Rooms here:
+  weapons_rack/
+  smithy/
+  supply_closet/
+
+CHALLENGE:
+  Go into each room using  cd
+  After each move, use  pwd  and write the full path on your map.

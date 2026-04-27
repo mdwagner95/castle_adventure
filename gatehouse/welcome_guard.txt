@@ -1,0 +1,7 @@
+*A guard stands at the entrance.*
+
+"Halt! To enter the castle, you must find the first password.
+ It is written somewhere in this gatehouse.
+ Use  ls  to see the files. Use  cat  to read them."
+
+The guard trips over his boots. He pretends it did not happen.

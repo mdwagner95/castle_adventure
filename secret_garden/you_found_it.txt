@@ -1,0 +1,19 @@
+THE SECRET GARDEN
+==================
+You found it! It was in the main folder the whole time.
+All it took was  ls  in the right place.
+
+Old vines. A stone bench. A dry fountain.
+Leaves piled up near the corner.
+
+The last password is buried under the leaves.
+But first you must clear them away.
+
+  Step 1: Delete the leaf pile
+            rm pile_of_leaves.txt
+
+  Step 2: Run the garden script
+            python3 garden_secret.py
+
+  The script checks that the leaves are gone
+  before it will reveal the password.

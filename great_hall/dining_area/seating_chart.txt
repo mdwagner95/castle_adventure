@@ -1,0 +1,15 @@
+ROYAL SEATING CHART
+====================
+Head of table: King Aldemar
+Left side:     The Knights
+Right side:    Visiting scholars (they brought their own snacks — rude)
+Far end:       Court jesters
+
+CHALLENGE:
+  Create a file here called  my_order.txt
+  Write what you would eat at the feast inside it.
+
+  Commands:
+    touch my_order.txt
+    echo "I would eat..." >> my_order.txt
+    cat my_order.txt

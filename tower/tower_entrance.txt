@@ -1,0 +1,16 @@
+THE TOWER
+==========
+Floors:
+  ground_floor/  — the library
+  mid_floor/     — the observatory
+  top_floor/     — Dame Thessaly's room + treasury
+
+Note from Dame Thessaly:
+  "Climb carefully. The observatory has a photograph.
+   Open it with  open  and read EVERY line — including the small text.
+   Most people miss what is written at the bottom."
+                                        — Dame T.
+
+CHALLENGE:
+  Use  pwd  at each floor as you climb.
+  Write the full path of each floor on your map.

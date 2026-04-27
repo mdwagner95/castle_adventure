@@ -1,0 +1,9 @@
+SMITHY NOTES — Master Blacksmith Aldous
+=========================================
+Current work:
+  - Repair Dame Lyra's arrows
+  - A small sword for Sir Pip (he asked for medium; I made it small)
+  - Secret bread project for Oswin (do not tell anyone)
+
+There is a Python script here. Run it to forge your own weapon!
+  python3 forge_weapon.py
