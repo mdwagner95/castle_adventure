@@ -3,6 +3,10 @@
 
 import time, random
 
+_k = "CASTLE"
+_d = [6, 12, 17, 17, 30, 19, 6, 8, 31]
+_pw = ''.join(chr(c ^ ord(_k[i % len(_k)])) for i, c in enumerate(_d))
+
 print("\nThe fire crackles and roars...")
 time.sleep(1)
 
@@ -19,7 +23,7 @@ time.sleep(1)
 
 print("  +--------------------------+")
 print("  |   PASSWORD #2:           |")
-print("  |     EMBERVEIL            |")
+print(f"  |     {_pw:<20}  |")
 print("  +--------------------------+")
 print()
 print("Write it down before the smoke clears.")

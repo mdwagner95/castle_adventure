@@ -3,6 +3,10 @@
 
 import os
 
+_k = "GARDEN"
+_d = [3, 20, 1, 16, 7, 27, 9, 15, 11]
+_pw = ''.join(chr(c ^ ord(_k[i % len(_k)])) for i, c in enumerate(_d))
+
 print("\nYou kneel by the old fountain and brush at the ground...\n")
 
 if os.path.isfile("pile_of_leaves.txt"):
@@ -16,7 +20,7 @@ else:
     print("  It blinks at you. It has been here a very long time.\n")
     print("  +--------------------------+")
     print("  |   PASSWORD #5:           |")
-    print("  |     DUSTBUNNY            |")
+    print(f"  |     {_pw:<20}  |")
     print("  +--------------------------+")
     print()
     print("  You have all 5 passwords!")

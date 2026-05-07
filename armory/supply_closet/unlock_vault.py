@@ -3,6 +3,10 @@
 
 import os
 
+_k = "FORGE"
+_d = [4, 0, 28, 2, 6, 20, 26, 1, 15, 0, 20]
+_pw = ''.join(chr(c ^ ord(_k[i % len(_k)])) for i, c in enumerate(_d))
+
 vault_exists = os.path.isdir("vault")
 key_exists   = os.path.isfile("vault/key.txt")
 
@@ -20,7 +24,7 @@ else:
     print("  The door swings open...\n")
     print("  +--------------------------+")
     print("  |   PASSWORD #3:           |")
-    print("  |     BONECRUSHER          |")
+    print(f"  |     {_pw:<20}  |")
     print("  +--------------------------+")
     print()
     print("  Write it down!")
